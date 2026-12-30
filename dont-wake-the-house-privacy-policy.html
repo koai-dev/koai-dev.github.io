@@ -1,0 +1,360 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Privacy Policy — Don't Wake the House</title>
+    <meta
+      name="description"
+      content="Privacy Policy for the Android game Don't Wake the House (com.dontwakethehouse.game)."
+    />
+    <style>
+      :root {
+        --bg: #12192e;
+        --card: #1b2440;
+        --border: rgba(255, 240, 202, 0.14);
+        --text: #f4eedc;
+        --muted: #c2c9dc;
+        --accent: #ffd366;
+        --link: #8cc8ff;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        padding: 32px 16px 56px;
+        background: var(--bg);
+        color: var(--text);
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+          Helvetica, Arial, sans-serif;
+        line-height: 1.65;
+      }
+
+      main {
+        max-width: 780px;
+        margin: 0 auto;
+        background: var(--card);
+        border: 1px solid var(--border);
+        border-radius: 16px;
+        padding: 32px 28px;
+        box-shadow: 0 20px 50px rgba(0, 0, 0, 0.35);
+      }
+
+      header {
+        border-bottom: 1px solid var(--border);
+        padding-bottom: 20px;
+        margin-bottom: 24px;
+      }
+
+      h1 {
+        margin: 0 0 10px;
+        font-size: 1.9rem;
+        line-height: 1.25;
+        color: var(--accent);
+      }
+
+      h2 {
+        margin: 28px 0 10px;
+        font-size: 1.2rem;
+        color: var(--accent);
+      }
+
+      p,
+      li {
+        color: var(--text);
+        font-size: 0.98rem;
+      }
+
+      .meta {
+        margin: 0;
+        color: var(--muted);
+        font-size: 0.92rem;
+      }
+
+      .highlight {
+        background: rgba(255, 211, 102, 0.08);
+        border-left: 3px solid var(--accent);
+        border-radius: 0 8px 8px 0;
+        padding: 12px 16px;
+        margin: 16px 0;
+      }
+
+      ul {
+        margin: 8px 0 12px;
+        padding-left: 22px;
+      }
+
+      li {
+        margin-bottom: 6px;
+      }
+
+      code {
+        background: rgba(255, 255, 255, 0.08);
+        border-radius: 4px;
+        padding: 1px 6px;
+        font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+        font-size: 0.9em;
+      }
+
+      a {
+        color: var(--link);
+      }
+
+      footer {
+        margin-top: 32px;
+        padding-top: 16px;
+        border-top: 1px solid var(--border);
+        color: var(--muted);
+        font-size: 0.9rem;
+      }
+
+      @media (max-width: 600px) {
+        main {
+          padding: 24px 18px;
+        }
+        h1 {
+          font-size: 1.55rem;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <header>
+        <h1>Privacy Policy</h1>
+        <p class="meta">
+          <strong>App:</strong> Don't Wake the House (Android package:
+          <code>com.dontwakethehouse.game</code>)<br />
+          <strong>Current Audited Build:</strong> Android v1.0.0 (versionCode
+          1)<br />
+          <strong>Effective Date:</strong> December 31, 2026<br />
+          <strong>Developer Contact:</strong>
+          <a href="mailto:idance2022@gmail.com">idance2022@gmail.com</a>
+        </p>
+      </header>
+
+      <section>
+        <h2>1. Privacy Overview</h2>
+        <div class="highlight">
+          <p style="margin: 0 0 8px">
+            In the <strong>current Android release (v1.0.0)</strong>, the
+            developer does not operate backend servers, does not sell user
+            information, and does not request or store personal details such as
+            names, emails, or account credentials. The game has no user
+            accounts, login, advertisements, analytics/tracking SDKs, or in-app
+            purchases; gameplay progress and preferences are stored locally on
+            your device (see Section 2).
+          </p>
+          <p style="margin: 0 0 8px">
+            <strong>Network requests (Google Fonts):</strong> When your device
+            is online, the Android WebView requests font files from Google Fonts
+            (<code>fonts.googleapis.com</code> and
+            <code>fonts.gstatic.com</code>) over HTTPS. Those requests transmit
+            standard HTTP metadata (such as your IP address and User-Agent)
+            directly to Google, whose handling is governed by Google's Privacy
+            Policy (see Section 4).
+          </p>
+          <p style="margin: 0">
+            <strong>Planned future integrations:</strong> Future releases are
+            planned to include Google AdMob advertising and may use Firebase
+            services. Neither SDK is included in v1.0.0, and this policy will be
+            updated before any version containing them is published (see Section
+            8).
+          </p>
+        </div>
+      </section>
+
+      <section>
+        <h2>2. Local Data Stored on Your Device</h2>
+        <p>
+          Gameplay progress and preferences are stored locally on your device
+          inside the Android WebView's local storage
+          (<code>window.localStorage</code>) under the keys
+          <code>dwth_progress_v2</code> and
+          <code>dwth_progress_backup_v2</code> (subject to Android Auto Backup
+          if enabled on your device; see Section 3). This local save data
+          contains:
+        </p>
+        <ul>
+          <li>
+            Campaign progress (unlocked nights, last played night, completed
+            nights, stars, whisper/challenge marks, best arousal score, and best
+            completion time).
+          </li>
+          <li>
+            In-game items and stats (Moon Coins, upgrade levels, gadget counts,
+            selected hoodie color, streak/best streak, endless best floor, daily
+            challenge completion dates, unlocked/claimed achievements, gameplay
+            counters, and loss counts by scene and cause).
+          </li>
+          <li>
+            Preferences (SFX and ambient audio volume, mute state, haptics,
+            reduced motion, high contrast, assist timing, left-hand button
+            layout, and selected display language).
+          </li>
+        </ul>
+        <p>
+          On first launch, the app reads <code>navigator.language</code> locally
+          to choose the initial display language (English, Hindi, Vietnamese,
+          Spanish, Portuguese, Indonesian, or Japanese). The app's own code does
+          not send this value to a developer server; however, standard WebView
+          HTTP headers (which may include language headers) on online Google
+          Fonts requests are governed by the WebView and Google Fonts as noted
+          in Section 4.
+        </p>
+        <p>
+          <strong>How to delete your data:</strong> You can clear the locally
+          stored game data on your device at any time by clearing the app's
+          storage in Android Settings or uninstalling the app. If Android Auto
+          Backup is enabled on your device, you may also need to manage or
+          delete any app backup stored in your Google Drive account (see Section
+          3).
+        </p>
+      </section>
+
+      <section>
+        <h2>3. Android Auto Backup</h2>
+        <p>
+          Because <code>android:allowBackup="true"</code> is enabled in the
+          Android manifest, if Android Auto Backup is turned on in your device
+          settings, Android may automatically back up the app's local save data
+          to your own Google Drive account. This backup is controlled entirely
+          by your device settings and governed by Google's Privacy Policy
+          (<a
+            href="https://policies.google.com/privacy"
+            rel="noopener noreferrer"
+            >https://policies.google.com/privacy</a
+          >). The developer has no access to these backups.
+        </p>
+      </section>
+
+      <section>
+        <h2>4. Network Requests (Google Fonts)</h2>
+        <p>
+          Although gameplay works fully offline, when your device is connected
+          to the Internet the app's WebView requests typography stylesheets and
+          font files from Google Fonts (<code>https://fonts.googleapis.com</code>
+          and <code>https://fonts.gstatic.com</code>) over HTTPS
+          (<code>usesCleartextTraffic="false"</code>).
+        </p>
+        <p>
+          As with any standard HTTPS request, Google Fonts servers receive
+          standard technical request information (such as your IP address,
+          WebView User-Agent, and standard browser headers such as
+          Accept-Language), which is handled under Google's Privacy Policy
+          (<a
+            href="https://policies.google.com/privacy"
+            rel="noopener noreferrer"
+            >https://policies.google.com/privacy</a
+          >). The app does not send any gameplay data, account identifiers, or
+          advertising IDs in those requests. When offline, the game falls back
+          to system fonts.
+        </p>
+      </section>
+
+      <section>
+        <h2>5. Third-Party Libraries &amp; SDKs</h2>
+        <p>
+          The following reflects the <strong>current Android release
+          (v1.0.0)</strong>, which bundles only core runtime and UI libraries
+          needed to run the game:
+        </p>
+        <ul>
+          <li>
+            Capacitor runtime and plugins: <code>@capacitor/core</code>,
+            <code>@capacitor/android</code>, <code>@capacitor/app</code>,
+            <code>@capacitor/haptics</code>, and
+            <code>@capacitor/status-bar</code>.
+          </li>
+          <li>
+            Standard AndroidX support libraries (AppCompat, CoordinatorLayout,
+            Core SplashScreen, Emoji2, Lifecycle, ProfileInstaller, WebKit).
+          </li>
+          <li>Static web UI libraries (React and Lucide icons).</li>
+        </ul>
+        <p>
+          No Google AdMob, Firebase, advertising, analytics, crash-reporting, or
+          social tracking SDKs are bundled in Android release v1.0.0.
+        </p>
+      </section>
+
+      <section>
+        <h2>6. Android Permissions Used</h2>
+        <ul>
+          <li>
+            <code>android.permission.INTERNET</code>: Required by the Capacitor
+            Android WebView container and used only to fetch Google Fonts over
+            HTTPS when your device is online.
+          </li>
+          <li>
+            <code>android.permission.VIBRATE</code>: Merged from
+            <code>@capacitor/haptics</code> to provide optional tactile feedback
+            during gameplay (you can disable haptics in Settings).
+          </li>
+        </ul>
+        <p>
+          The app also declares AndroidX's internal signature-level permission
+          <code>com.dontwakethehouse.game.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</code>
+          used automatically by AndroidX components. It does not request any
+          sensitive permissions such as location, camera, microphone, contacts,
+          external storage, or Advertising ID.
+        </p>
+      </section>
+
+      <section>
+        <h2>7. Children's Privacy</h2>
+        <p>
+          <strong>Don't Wake the House</strong> is configured for ages 13 and
+          older on Google Play. In the current release (v1.0.0), the developer
+          does not operate backend servers, provide user accounts, or solicit
+          personal information from children under 13 or other users; gameplay
+          data is stored locally on the device (Section 2), while standard HTTPS
+          font requests made when online are handled by Google Fonts as
+          described in Section 4.
+        </p>
+      </section>
+
+      <section>
+        <h2>8. Planned Future Integrations (AdMob &amp; Firebase)</h2>
+        <p>
+          This section distinguishes planned updates from the currently audited
+          Android release (<strong>v1.0.0</strong>, which contains neither
+          AdMob nor Firebase). Future versions of
+          <strong>Don't Wake the House</strong> are planned to include Google
+          AdMob advertising and may integrate Firebase services. Because those
+          integrations have not yet been implemented or audited, this policy
+          does not yet list specific SDK modules or data-collection behaviors
+          for them.
+        </p>
+        <p>
+          Before any build containing Google AdMob or Firebase is published,
+          this Privacy Policy (including specific data categories, links to
+          applicable third-party privacy policies, and consent or opt-out
+          options where required) and the Google Play Data safety and Ads
+          declarations will be updated to accurately match the actual release
+          build.
+        </p>
+      </section>
+
+      <section>
+        <h2>9. Changes to This Policy &amp; Contact</h2>
+        <p>
+          If this Privacy Policy is updated (for example, if future versions
+          introduce new features), the revised policy will be posted on this
+          page with an updated effective date.
+        </p>
+        <p>
+          If you have any questions about this Privacy Policy, please contact:
+          <a href="mailto:idance2022@gmail.com">idance2022@gmail.com</a>
+        </p>
+      </section>
+
+      <footer>
+        Don't Wake the House &middot; <code>com.dontwakethehouse.game</code>
+      </footer>
+    </main>
+  </body>
+</html>
